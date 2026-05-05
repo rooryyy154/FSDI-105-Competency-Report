@@ -6,36 +6,30 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <title>Registration</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Pet Salon</a>
+    <nav class="navbar navbar-expand-lg pm-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand pm-brand" href="index.html">Petmania</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="registration.html">Registration</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link pm-nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link pm-nav-link active" href="registration.html">Registration</a></li>
+                    <li class="nav-item"><a class="nav-link pm-nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item ms-2"><button id="darkModeBtn" class="pm-dark-btn">🌗</button></li>
                 </ul>
             </div>
-            <button id="darkModeBtn">🌗</button>
         </div>
     </nav>
 
     <div class="container mt-4">
-
         <h1>Registration</h1>
         <section id="formSection">
             <div class="form-box">
@@ -83,20 +77,13 @@
             <table class="table mt-4">
                 <thead>
                     <tr>
-                        <th>Name</th>
-                        <th>Age</th>
-                        <th>Type</th>
-                        <th>Gender</th>
-                        <th>Service</th>
-                        <th>Breed</th>
-                        <th>Delete</th>
+                        <th>Name</th><th>Age</th><th>Type</th><th>Gender</th>
+                        <th>Service</th><th>Breed</th><th>Delete</th>
                     </tr>
                 </thead>
-                <tbody id="petsTable">
-                </tbody>
+                <tbody id="petsTable"></tbody>
             </table>
         </section>
-
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

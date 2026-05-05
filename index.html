@@ -6,38 +6,131 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <title>About us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Petmania Salon</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Pet Salon</a>
+
+    <nav class="navbar navbar-expand-lg pm-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand pm-brand" href="index.html">Petmania</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="registration.html">Registration</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+                    <li class="nav-item"><a class="nav-link pm-nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link pm-nav-link" href="registration.html">Registration</a></li>
+                    <li class="nav-item"><a class="nav-link pm-nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item ms-2"><button id="darkModeBtn" class="pm-dark-btn">🌗</button></li>
                 </ul>
             </div>
-            <button id="darkModeBtn">🌗</button>
         </div>
     </nav>
 
-    <div class="container mt-4">
-        <h1>About Us</h1>
-        <p id="salonInfo"></p>
-    </div>
+    <section class="hero-section">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1 class="hero-title">Welcome to<br><em>Petmania Salon!</em></h1>
+                <p class="hero-subtitle">Professional grooming with love, care, and a whole lot of pampering for your furry family members.</p>
+                <div class="d-flex gap-3 flex-wrap mt-4">
+                    <a href="registration.html" class="btn pm-btn-primary btn-lg">Book an Appointment</a>
+                    <a href="services.html" class="btn pm-btn-outline btn-lg">See Our Services</a>
+                </div>
+            </div>
+            <div class="hero-img-wrap">
+                <img src="pug.png" alt="Pug" class="hero-pug">
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="section-label">About Us</div>
+            <h2 class="section-title">A salon built with <em>passion</em></h2>
+            <div class="row g-4 mt-2">
+                <div class="col-md-4">
+                    <div class="about-card">
+                        <h3>Our Mission</h3>
+                        <p>At Petmania Salon, we believe every pet deserves to look and feel their absolute best. We treat each animal with the same love and attention we'd give our own.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="about-card">
+                        <h3>Our Expertise</h3>
+                        <p>Our skilled groomers specialize in baths, haircuts, nail trims, and full grooming packages.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="about-card">
+                        <h3>Our Space</h3>
+                        <p>Located in Tecatito, CA, our cozy salon is designed to be calm and stress-free for your pets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="clients-section">
+        <div class="container">
+            <h2 class="section-title">Featured <em>Pets</em></h2>
+            <p class="section-sub">Some of our most beloved regulars clients.</p>
+            <div class="row g-4 mt-2 justify-content-center">
+                <div class="col-md-5">
+                    <div class="client-card">
+                        <img src="gaia.jpeg" alt="Gaia" class="client-img">
+                        <div class="client-name-bar">
+                            <span class="client-name">Gaia</span>
+                            <span class="client-tag">Bath & Haircut</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="client-card">
+                        <img src="copita.jpeg" alt="Copita" class="client-img">
+                        <div class="client-name-bar">
+                            <span class="client-name">Copita</span>
+                            <span class="client-tag">Nail Trimming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-label">Find Us</div>
+            <h2 class="section-title">Visit <em>Petmania</em></h2>
+            <div class="row g-4 mt-2 justify-content-center">
+                <div class="col-md-4">
+                    <div class="contact-card">
+                        <h5>Address</h5>
+                        <p>151 Tecatito Rd<br>San Diego, CA 91981</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-card">
+                        <h5>Hours</h5>
+                        <p>Monday – Saturday<br>8:00 AM – 5:00 PM</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-card">
+                        <h5>Phone</h5>
+                        <p>665-119-7356</p>
+                        <a href="registration.html" class="btn pm-btn-primary btn-sm mt-2">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pm-footer text-center">
+        <p>Petmania Salon &copy; 2026 · By Arturo Martinez</p>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="./salon.js"></script>

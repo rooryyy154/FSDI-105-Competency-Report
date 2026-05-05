@@ -11,7 +11,7 @@ $("#registerBtn").click(function() {
     let description = $("#serviceDescription").val();
     let price = $("#servicePrice").val();
 
-    $("#serviceName, #serviceDescription, #servicePrice").css("border-color", "");
+    $("#serviceName,  #serviceDescription, #servicePrice").css("border-color", "");
 
     let valid = true;
 
